@@ -1,10 +1,10 @@
 Summary:	Tool for transport of asynchronous serial devices over UDP/IP
 Name:		serialoverip
 Version:	1.0
-Release:	8
+Release:	9
 License:	GPL
 Group:		Networking/Other
-URL:		https://sourceforge.net/projects/serialoverip
+URL:		https://sourceforge.net/projects/serialoverip/
 Source0:	%{name}-%{version}.tar.bz2
 Patch0:		serialoverip-1.0-gcc3x.diff
 BuildRoot:	%{_tmppath}/%{name}-%{version}-buildroot
